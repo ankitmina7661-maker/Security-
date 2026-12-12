@@ -1,0 +1,5 @@
+python-telegram-bot==22.8
+nudenet==3.4.2
+Pillow==13.0.0
+imageio-ffmpeg==0.6.0
+anthropic>=0.40.0
